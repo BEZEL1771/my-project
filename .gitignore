@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# ログ・一時ファイル
+*.log
+*.tmp
+
+# 環境設定（秘密情報）
+.env
+.env.local
+
+# 依存・ビルド成果物
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
